@@ -1,0 +1,3 @@
+- [Probability Review](https://see.stanford.edu/materials/aimlcs229/cs229-prob.pdf)
+- [Linear Algebra Review](https://see.stanford.edu/materials/aimlcs229/cs229-linalg.pdf)
+- [Basic Calculus Refresher](http://www.stat.wisc.edu/~ifischer/calculus.pdf)
