@@ -2,6 +2,8 @@
 
 "Learning from data" is a technique used when there is no mathematical solution to a problem, but there is data available to formulate an empirical solution.
 
+Phrased another way, learning from data allows one to utilize a data set to reduce a set of hypotheses to its most like member(s).
+
 To build intuition, consider the situation in which a bank needs to determine whether or not to issue a loan to a prospective customer.  The decision will be based on the customer's attributes, which may include
 * Salary
 * Total debt
