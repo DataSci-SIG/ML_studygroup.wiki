@@ -32,7 +32,7 @@ It can be proven that this algorithm will always find a weight vector that will 
 
 Supervised learning involves data in which the correct output is known.
 
-This type of learning includes continuous variables, categorical variables, and, arguably, time series data.
+This type of learning includes continuous output, categorical output, and, arguably, time series output.
 
 A generalization of typical supervised learning tasks is reinforcement learning.
 * This situation arises when a learner's output can be "graded" on a continuum of quality
