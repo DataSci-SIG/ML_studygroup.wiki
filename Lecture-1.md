@@ -9,5 +9,6 @@ A very simple model for learning is the perceptron, which weights each feature, 
 
 In our example, if a customer's attributes, after being weighted by their importance, sum to an appropriate level, the bank will decide to issue a loan.
 
-
+Mathematically, the perceptron's decision process can be represented as
+$h(\textbf{x}) = sign((\sigma w_i x_i) + b)$
 
