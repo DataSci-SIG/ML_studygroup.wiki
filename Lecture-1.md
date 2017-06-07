@@ -28,6 +28,8 @@ The algorithm can be summarized as these steps:
 
 It can be proven that this algorithm will always find a weight vector that will accurately divide linearly separable data points.
 
+[This article](https://datasciencelab.wordpress.com/2014/01/10/machine-learning-classics-the-perceptron/) presents an implementation of the perceptron learning algorithm in Python, complete with GIFs of the update process.
+
 # Types of Learning
 
 ## Supervised Learning
